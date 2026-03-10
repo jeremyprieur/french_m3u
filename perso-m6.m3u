@@ -1,0 +1,5 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id="M6HD" tvg-name="M6" tvg-logo="https://logo.m6.fr/logo.png" group-title="TV Française",M6
+#EXTVLCOPT:http-referrer=https://tvradiozap.eu/
+https://tvradiozap.eu/tools/np-m3u8.php/m6hd
